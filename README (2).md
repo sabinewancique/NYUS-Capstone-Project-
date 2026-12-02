@@ -194,20 +194,7 @@ decisions.
 PASSNYC. (2016). *2016 PASSNYC School Explorer* \[Data set\]. Dataset
 provided for the COOP Cohort C676 / NYU SPS capstone project.
 
-## Suggested Repository Structure
 
-``` text
-.
-├── data/                 # Dataset files, subject to source permissions
-├── notebooks/            # Data cleaning, analysis, and modeling notebooks
-├── sql/                  # SQL queries
-├── tableau/              # Tableau workbook and dashboard exports
-├── visuals/              # Charts and dashboard screenshots
-└── README.md
-```
-
-Adjust this structure to match the files actually included in the
-repository. Do not upload restricted or sensitive data.
 
 ## Author
 
